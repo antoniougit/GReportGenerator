@@ -1,4 +1,4 @@
-# Gap reporting v1.1.1
+# Client reporting v1.1.1
 
 First revision: 01/02/2023
 
